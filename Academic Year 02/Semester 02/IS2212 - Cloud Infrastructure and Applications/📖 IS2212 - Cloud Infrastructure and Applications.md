@@ -8,6 +8,7 @@
 > This course traces the architectural and operational evolution of enterprise IT—following a retail enterprise's real-world transition from traditional on-premises datacenters, through server virtualization, to modern cloud-native infrastructures. Students master distributed computing foundations, cloud service models (IaaS, PaaS, SaaS), elasticity, infrastructure automation, and resilient cloud architecture.
 
 ---
+
 # The specific objectives of the module include:
 
 - **Traditional Datacenter Architecture & Limitations:** Deconstructing facilities (TIA-942), computing, storage (SAN/NAS), networking fabrics, and analyzing the financial and operational trade-offs of fixed-capacity planning (CapEx vs OpEx).
@@ -17,6 +18,7 @@
 - **Scalability, Resilience & Cloud Mindset:** Differentiating vertical scaling (scale-up) from horizontal scaling (scale-out), architectural statelessness, and shifting from procurement to service-oriented operations.
 
 ---
+
 # Topic Covered
 
 ### Part 1: Datacenter Foundations, Virtualization & Service Models
@@ -44,7 +46,19 @@
 	- **Deep-Dive into IaaS, PaaS, and SaaS:** Technical capabilities, consumer decisions, benefits, trade-offs, and enterprise retailer fit.
 	- **Control vs. Convenience:** The fundamental trade-off spectrum and multi-model service composition.
 
+4. [[Cloud Deployment Models]]
+	- **The Four Deployment Models:** Public, Private, Multicloud, Community, and Hybrid cloud taxonomies and trade-offs.
+	- **The Governance Axiom:** Service models define what you rent; deployment models define where and for whom.
+	- **Physical Cloud Topology:** Global Regions, Availability Zones (AZs), and Edge Locations / CDN caching points.
+	- **Hybrid Cloud Mechanics & Cloud Bursting:** Legacy inertia, low-latency factory/warehouse edge needs, and the hybrid operational tax.
+	- **Architectural Reality (Stage vs. Destination):** Phased transitional stepping stone vs. permanent hybrid equilibrium.
+	- **System-First Decision Framework:** Kavis 4-step discovery methodology, the 6 driving decision criteria, and rule-of-thumb flowchart.
+	- **Multi-Criteria Weighted Scoring Matrix:** Mathematical evaluation model ($\sum w_i \times s_i$) and the Retailer Payroll worked case study.
+	- **Real-World Case Study (NOAA):** Rapid 25,000-user government SaaS migration analysis (Pressure, Removed, Not Solved).
+	- **Strategic Enterprise Workload Placement:** Architectural mapping for web shop, inventory, payroll, payments, analytics, and photo storage.
+
 ---
+
 # IS2212 Syllabus
 
 ![[IS2212 - Syllabus.pdf]]
