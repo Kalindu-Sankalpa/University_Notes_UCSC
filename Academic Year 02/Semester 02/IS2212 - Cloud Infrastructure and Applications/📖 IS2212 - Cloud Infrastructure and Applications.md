@@ -57,6 +57,18 @@
 	- **Real-World Case Study (NOAA):** Rapid 25,000-user government SaaS migration analysis (Pressure, Removed, Not Solved).
 	- **Strategic Enterprise Workload Placement:** Architectural mapping for web shop, inventory, payroll, payments, analytics, and photo storage.
 
+### Part 2: Cloud Economics, Elasticity & Resilience
+
+5. [[Cloud Costs, Pricing & FinOps]]
+	- **CapEx vs. OpEx & Hidden TCO:** Capital vs. operational spending, Cost of Capital, Sunk, Integration, and Lock-In costs, plus Peaky vs. Flat load simulations.
+	- **Meters, Pricing & Serverless:** Virtual servers, storage, network egress, On-Demand vs. Committed vs. Spot, Lambda `GB-second` breakeven economics, Obama 2012 vs. 37signals cases.
+	- **Cloud FinOps & Unit Economics:** Eliminating the "Supermarket Effect" across Engineering, Finance & Business via Usage $\times$ Rate levers, mandatory resource tags, and Cost per Order metrics.
+
+6. [[Cloud Architecture & Resilience]]
+	- **Hosting vs. Cloud-Native (`IDEAL`):** Isolated state, Distribution, Elasticity, Automated management, and Loose coupling across five workload shapes and Cloud Bursting.
+	- **Statelessness, Load Balancing & REST:** Solving the shopping cart bottleneck via external state stores, REST's 6 constraints, Uniform HTTP Contracts, and ACID vs. BASE consistency.
+	- **Multitenancy & Resilience Engineering:** Total Isolation vs. Data Isolation vs. Data Segregation, Multi-Single-Tenancy containers, Robust/Resilient/Antifragile maturity, MTBF vs. MTTR, and Active-Active vs. Active-Passive failover.
+
 ---
 
 # IS2212 Syllabus
