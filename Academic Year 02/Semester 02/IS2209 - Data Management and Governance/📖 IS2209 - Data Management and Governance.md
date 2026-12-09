@@ -32,6 +32,21 @@
 	- **Database System Components & DBLC:** The 5 foundational components (Hardware, Software, People, Procedures, Data) and the 6-phase Database Life Cycle.
 	- **Modern Data Models & DBaaS:** Comparative evaluation of Relational, Object-Oriented, NoSQL, Vector/Time-Series frontier engines, and Cloud Database-as-a-Service architectures.
 
+2. [[Data Modeling, Database Design & Relational Algebra]]
+	- **Governance Across DBLC:** Aligning policy, privacy, metadata ownership, auditability, stewardship, and retention across all six DBLC stages.
+	- **Three-Level Schema Abstraction:** Conceptual, Logical, and Physical schema progression alongside the Database Design Process funnel.
+	- **Relational Algebra & Calculus:** Procedural operators ($\sigma$, $\pi$, $\rho$, $\cup$, $\cap$, $-$, $\times$, $\bowtie$ Inner/Outer Joins, $\div$ Division) vs. declarative TRC/DRC and SQL's Big 6 clauses.
+
+3. [[Stored Procedures, Triggers, Events & Functions]]
+	- **Stored Procedures:** Reusable server-side SQL routines using `IN`/`OUT`/`INOUT` parameters, conditionals, loops, and `ROW_COUNT()` inspection.
+	- **Database Triggers & Lifecycle Buffers:** `BEFORE` vs. `AFTER` semantics, `OLD.col` / `NEW.col` mutability guards, salary validation, audit trails, and fee-protection `SIGNAL` blocks.
+	- **Events & Functions:** Automated `event_scheduler` cron jobs (`clean_logs`), built-in scalar/aggregate functions, and `DETERMINISTIC` User-Defined Functions (`calc_age`, `Dept_size`).
+
+4. [[Transaction Management]]
+	- **Logical Units of Work & ACID:** Atomicity, Consistency preservation, Isolation, and Durability across multi-step Transaction Processing Systems (TPS).
+	- **Append-Only Transaction Logs:** `BFIM` (undo) and `AFIM` (redo) log records connected via `PREV`/`NEXT` pointers to guarantee crash recovery across failures.
+	- **Concurrency Control Anomalies:** Diagnosing Lost Updates, Dirty Reads (Temporary Updates), Incorrect Summaries, Unrepeatable Reads, and Phantom Reads.
+
 ---
 
 # IS2209 Syllabus
