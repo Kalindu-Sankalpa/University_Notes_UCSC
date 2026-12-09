@@ -48,8 +48,8 @@
 	- **Synthesis Artifacts:** Structuring 4-quadrant empathy maps (Says, Thinks, Does, Feels), behavioral user personas, and task analysis.
 
 3. [[Usability Heuristics & UX Laws]]
-	- **Expert Inspection Methods:** Cognitive Walkthrough procedure (the 4 core questions) and Heuristic Evaluation protocols.
-	- **Nielsen's 10 Usability Heuristics:** In-depth breakdown with concrete violations and design solutions.
+	- **Expert Inspection Methods:** Cognitive Walkthrough procedure (the 4 core questions), 2-pass Heuristic Evaluation protocols, 0–4 Severity Ratings, and User Testing comparison.
+	- **Nielsen's 10 Usability Heuristics & Shneiderman's 8 Golden Rules:** In-depth breakdown with concrete violations, error prevention guards, and design solutions.
 	- **Core Psychological UX Laws:** Fitts's Law, Hick's Law, Miller's Law, Jakob's Law, Aesthetic-Usability Effect, and Doherty Threshold.
 	- **Norman's Conceptual Models:** Resolving the Gulf of Execution and Gulf of Evaluation.
 

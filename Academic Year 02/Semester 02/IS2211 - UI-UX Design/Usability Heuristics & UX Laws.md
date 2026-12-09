@@ -105,6 +105,50 @@ Jakob Nielsen and Rolf Molich formulated 10 general rules of thumb for interacti
 | **9** | **Recognize, Diagnose, & Recover from Errors** | Error messages should be expressed in plain language (no codes), precisely indicate the problem, and constructively suggest a solution. | Displaying a generic red banner: *"Submission Failed: Invalid Input."* without pointing to which field failed. | Highlight the exact form field with a red border, focusing the cursor on it, and state: *"Password must contain at least 8 characters and one numerical digit."* |
 | **10** | **Help & Documentation** | Even though it is better if the system can be used without documentation, it may be necessary to provide help and documentation that is easy to search. | Help center consists of a 400-page unindexed static PDF file. | Offer contextual in-app tooltips, onboarding micro-tours, and a searchable FAQ knowledge base integrated directly into the application header. |
 
+## 4.1 Heuristic Evaluation Procedure & 0–4 Severity Ratings
+
+As detailed in the Moodle companion deck (`heuristic.ppt`), expert **Heuristic Evaluation** follows a structured two-pass inspection methodology typically lasting **1 to 2 hours** per evaluator:
+
+- **Independent Two-Pass Inspection:**
+  1. **Pass 1 (Flow Acquaintance):** Evaluators explore the end-to-end interface freely to grasp information organization, general workflows, and domain scope.
+  2. **Pass 2 (Deep Element Audit):** Evaluators scrutinize granular UI mechanisms—including (a) information organization and task flow, (b) interaction mechanisms provided (or omitted), and (c) visual presentation characteristics—mapping every violation explicitly to an underlying heuristic.
+- **Dual Expertise Requirement:** Optimal defect discovery combines two distinct competencies: **usability expertise** (knowing HCI patterns and heuristics) and **application/domain expertise** (understanding user tasks and industry constraints).
+- **Group Debriefing & Fix Generation:** After independent inspections complete, evaluators and designers run a structured debriefing session to separate tactical fixes (e.g., clearer labels, missing feedback) from deep structural redesigns (e.g., confusing navigation hierarchies).
+
+| Severity Rating | Classification | Triage Priority | Assessment Factors |
+| :---: | :--- | :--- | :--- |
+| **0** | Not a Usability Problem | Ignore | Disagreement with subjective preference rather than genuine UX friction |
+| **1** | Cosmetic Problem | Low (Fix only if spare time permits) | Minor aesthetic alignment or wording flaw affecting negligible workflow speed |
+| **2** | Minor Usability Problem | Medium Priority | Causes mild hesitation or friction; users can recover independently |
+| **3** | Major Usability Problem | High Priority (Fix before sprint close) | Severely degrades task efficiency or forces frequent user errors |
+| **4** | **Usability Catastrophe** | **Imperative Release Blocker** | Completely prevents task completion or causes irreversible data/financial loss |
+
+> [!tip] Severity Assessment Triad
+> Severity ratings synthesize three concrete empirical variables: **(1) Frequency** (what proportion of users encounter it), **(2) Impact** (how easy or hard it is to overcome), and **(3) Persistence** (one-time annoyance vs. recurring blocker).
+
+## 4.2 Ben Shneiderman’s 8 Golden Rules & Error Prevention
+
+Alongside Nielsen's 10 heuristics (revised from his 1990 baseline—shifting *"Simple and natural dialogue"* and *"Cleanly marked exits"* toward modern recognition, control, and aesthetic minimalism), Ben Shneiderman established **8 Golden Rules of Interface Design** overlapping heavily with Nielsen's core framework:
+
+1. **Strive for Consistency:** Maintain uniform terminology, colors, prompts, and command sequences across screens.
+2. **Enable Frequent Users to Use Shortcuts:** Support keyboard accelerators, macros, and abbreviations for expert efficiency.
+3. **Offer Informative Feedback:** Deliver modest responses for routine actions and substantial confirmation for infrequent critical events.
+4. **Design Dialogs to Yield Closure:** Organize action sequences cleanly with a definite beginning, middle, and reassuring completion state.
+5. **Offer Error Prevention & Simple Error Handling:** Prevent errors structurally upfront; if invalid input occurs, permit localized correction without retyping everything.
+   - *Tactical Guards:* Prefer constrained **menus and selection lists** over freeform text commands; validate legal field values strictly; explicitly insert or match paired delimiters (`(...)`, `{...}`); automate repetitive command sequences into safe macros.
+6. **Permit Easy Reversal of Actions:** Encourage fearless exploration through effortless single-step or multi-step Undo.
+7. **Support Internal Locus of Control:** Empower experienced operators to initiate actions directly rather than forcing passive system-dictated pacing.
+8. **Reduce Short-Term Memory Load:** Keep display layouts compact, consolidate multi-page flows, and prefer recognition over human recall.
+
+## 4.3 Heuristic Evaluation vs. Empirical User Testing
+
+| Evaluation Dimension | Heuristic Evaluation (Expert Inspection) | Empirical User Testing (Lab / Field) |
+| :--- | :--- | :--- |
+| **Participants** | UI/UX evaluators (who may initially lack deep domain familiarity) | Representative end users (non-experts in UI engineering) |
+| **Timeline Readiness** | Viable very early on paper mock-ups or unstable wireframe prototypes | Requires functional, interactive task scenarios |
+| **Support & Assistance** | Evaluators may receive domain hints and observer advice in lieu of docs | **Strict No-Hints Rule:** Assistants avoid rescuing users to expose true friction |
+| **Primary Output** | Observer notes or formal defect report keyed to violated principles & severities | Quantitative task completion metrics + qualitative behavioral analysis by observer |
+
 ---
 
 # 5. Psychological UX Laws
@@ -203,3 +247,4 @@ Developed by the Berlin School of experimental psychology (Wertheimer, Koffka, K
 
 # Lecture Notes
 ![[IS2211 - 03. Usability Heuristics & UX Laws.pdf]]
+![[heuristic.ppt]]
