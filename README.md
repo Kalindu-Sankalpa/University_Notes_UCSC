@@ -1,153 +1,117 @@
 <div align="center">
-
-# 📚 UCSC Notes
-
-**University of Colombo School of Computing**
-*A community-driven, open note vault for IS undergraduates*
-
-[![Made with Obsidian](https://img.shields.io/badge/Made%20with-Obsidian-7C3AED?style=flat&logo=obsidian&logoColor=white)](https://obsidian.md)
-[![Academic Year](https://img.shields.io/badge/Currently%20Uploading-Year%2002-blue?style=flat)](.)
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat)](LICENSE)
-[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-orange?style=flat)](CONTRIBUTING.md)
-
-🎓 *Handcrafted notes from a UCSC student — shared freely so every student can study smarter.*
+  <h1>UCSC Information Systems — Obsidian Note Vault</h1>
+  <p><strong>University of Colombo School of Computing (UCSC)</strong><br />An open, structured Obsidian knowledge base for IS undergraduates</p>
+  <p>
+    <img src="https://img.shields.io/badge/Made%20with-Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white" alt="Obsidian" />
+    <img src="https://img.shields.io/badge/Markdown%20Notes-199-0EA5E9?style=flat-square" alt="199 Notes" />
+    <img src="https://img.shields.io/badge/Lecture%20%26%20Past%20Paper%20PDFs-246-10B981?style=flat-square" alt="246 PDFs" />
+    <img src="https://img.shields.io/badge/Current%20Coverage-Year%2001%20%26%20Year%2002-F59E0B?style=flat-square" alt="Year 01 & Year 02" />
+  </p>
 </div>
 
----
-
-## 🗂️ What's Inside
-
-This vault contains structured, topic-by-topic Markdown notes for each module, along with original lecture PDFs — all organized by Academic Year and Semester.
-
-```
-UCSC-Notes/
-├── 📁 Academic Year 01/
-│   ├── 📁 Semester 01/
-│   │   ├── 📘 IS1201 — Programing and Problem Solving
-│   │   ├── 📘 IS1202 — Computer Systems
-│   │   ├── 📘 IS1203 — Foundations Of Information Systems
-│   │   ├── 📘 IS1204 - Fundamentals of Software Engineering
-│   │   ├── 📘 IS1205 - Introduction to Management
-│   │   └── 📘 IS1206 - Mathematics for Computing
-│   └── 📁 Semester 02/
-│       ├── 📘 IS1208 — Systems Analysis and Design
-│       ├── 📘 IS1209 — IT Project Management
-│       ├── 📘 IS1210 — Database Systems
-│       ├── 📘 IS1211 — Computer Networks
-│       ├── 📘 IS1212 — Fundamentals of Probability and Statistics
-│       ├── 📘 IS1213 — Organizational Behavior
-│       └── 📘 IS1214 — Data Structures and Algorithms
-├── 📁 Academic Year 02/
-│   ├── 📁 Semester 01/
-│   │   ├── 📘 IS2202 — Advanced Data Structures and Algorithms
-│   │   ├── 📘 IS2203 — Object Oriented Programming
-│   │   ├── 📘 IS2204 — Information System Security
-│   │   ├── 📘 IS2205 — Mobile Application Design and Development
-│   │   ├── 📘 IS2206 — Business Process Management
-│   │   └── 📘 IS2207 — Electronics and Physical Computing
-│   └── 📁 Semester 02/
-│       ├── 📘 IS2208 — Information Systems Management and Strategy
-│       ├── 📘 IS2209 — Data Management and Governance
-│       ├── 📘 IS2210 — Applied Data Science
-│       ├── 📘 IS2211 — UI/UX Design
-│       └── 📘 IS2212 — Cloud Infrastructure and Applications
-├── 📁 Academic Year 03/          🔜 Coming Soon
-├── 📁 Academic Year 04/          🔜 Coming Soon
-└── 📁 Past Papers
-```
-
-Each module folder contains:
-- 📝 **Topic notes** — concise, well-structured Markdown files
-- 🖼️ **Images** — diagrams and visuals referenced in the notes
-- 📄 **Lecture Notes** — original PDFs from lectures
-- 📋 **Lesson Plan** — module overview and topic list
+Handcrafted topic-by-topic Markdown study notes, diagrams, original lecture PDFs, interactive HTML study visualizers, and past papers organized by academic year and semester.
 
 ---
 
-## 🚀 Getting Started with Obsidian
+## Interactive Study Artifacts Included
 
-This vault is optimized for **[Obsidian](https://obsidian.md)** — a free, offline-first note app that renders Markdown beautifully and lets you navigate notes like a knowledge graph.
+In addition to Markdown notes and lecture slides, the vault includes standalone interactive HTML learning tools you can open directly in any browser:
 
-### Step 1 — Download & Install Obsidian
+| Interactive Mind Map (`IS1206` / Networking) | B-Tree Insertion & Split Visualizer (`IS2202`) |
+| :---: | :---: |
+| ![Interactive Mind Map](docs/screenshots/math-mindmap.png) | ![B-Tree Visualizer](docs/screenshots/btree-visualizer.png) |
 
-Go to **[obsidian.md](https://obsidian.md)** and download the version for your OS (Windows / macOS / Linux / Android / iOS). Install it normally.
+---
 
-### Step 2 — Clone or Download This Repository
+## Vault Contents & Module Directory
 
-**Option A — Git (recommended)**
-```bash
-git clone https://github.com/Kalindu-Sankalpa/University_Notes_UCSC.git
+| Academic Year | Semester | Markdown Notes | PDFs | Status |
+| :--- | :--- | :---: | :---: | :--- |
+| **Year 01** | Semester 01 & 02 | 112 | 117 | Complete |
+| **Year 02** | Semester 01 & 02 | 86 | 108 | In progress (Sem 02 active) |
+| **Past Papers** | Year 01 & Year 02 | 1 | 21 | Growing archive |
+| **Years 03 & 04** | — | — | — | Planned |
+
+<details>
+<summary><strong>Browse full folder &amp; module tree</strong></summary>
+
+```text
+University_Notes_UCSC/
+├── Academic Year 01/
+│   ├── Semester - 01/
+│   │   ├── IS1201 - Programming and Problem Solving
+│   │   ├── IS1202 - Computer Systems
+│   │   ├── IS1203 - Foundations Of Information Systems
+│   │   ├── IS1204 - Fundamentals of Software Engineering
+│   │   ├── IS1205 - Introduction to Management
+│   │   └── IS1206 - Mathematics for Computing          (+ Artifacts/mindmap.html)
+│   └── Semester - 02/
+│       ├── IS1208 - Systems Analysis and Design
+│       ├── IS1209 - Information Technology Project Management
+│       ├── IS1210 - Database Systems
+│       ├── IS1211 - Computer Networks
+│       ├── IS1212 - Fundamentals of Probability and Statistics
+│       ├── IS1213 - Organizational Behavior
+│       └── IS1214 - Data Structures and Algorithms
+├── Academic Year 02/
+│   ├── Semester 01/
+│   │   ├── IS2202 - Advanced Data Structures and Algorithms  (+ btree_animation.html)
+│   │   ├── IS2203 - Object Oriented Programming
+│   │   ├── IS2204 - Information System Security
+│   │   ├── IS2205 - Mobile Application Design and Development
+│   │   ├── IS2206 - Business Process Management
+│   │   └── IS2207 - Electronics and Physical Computing
+│   └── Semester 02/
+│       ├── IS2208 - Information Systems Management and Strategy
+│       ├── IS2209 - Data Management and Governance
+│       ├── IS2210 - Applied Data Science
+│       ├── IS2211 - UI-UX Design
+│       └── IS2212 - Cloud Infrastructure and Applications
+└── Past Papers/
+    ├── Past Papers.md
+    ├── Academic Year 01/ (Semester 01 & Semester 02)
+    └── Academic Year 02/ (Semester 01)
 ```
 
-**Option B — Download ZIP**
+</details>
 
-Click the green **`Code`** button on this page → **Download ZIP** → Extract the folder somewhere convenient (e.g. `Documents/UCSC-Notes`).
-
-### Step 3 — Open as a Vault in Obsidian
-
-1. Launch **Obsidian**
-2. On the welcome screen, click **"Open folder as vault"**
-3. Navigate to and select the **`University_Notes_UCSC-main`** folder (the one containing `.obsidian/`)
-4. Click **Open**
-
-> ⚠️ Make sure you open the **root folder** (the one that has `.obsidian/` inside it), not a sub-folder.
-
-### Step 4 — Trust the Vault (if prompted)
-
-Obsidian may ask whether to trust the vault. Click **"Trust author and enable plugins"** to activate the included theme and plugins.
-
-### You're in! 🎉
-
-The vault comes pre-configured with:
-- 🎨 **Cupertino theme** — clean, modern look
-- 📐 **Editor Width Slider** plugin — adjust line width to your comfort
-
-Use the **left sidebar** to browse files, or press `Ctrl+O` / `Cmd+O` to search by name.
+Each module folder generally contains:
+- **Topic Notes (`.md`)** — concise, structured summaries written for quick revision.
+- **Diagrams & Images** — embedded visuals referenced by the notes.
+- **Lecture Notes (`.pdf`)** — original lecture handouts and slides.
+- **Lesson Plan** — module syllabus and topic breakdown.
 
 ---
 
-## 🗓️ Road-map
+## Getting Started with Obsidian
 
-| Academic Year | Semester         | Status         |
-| ------------- | ---------------- | -------------- |
-| Year 01       | Semester 01      | ✅ Available    |
-| Year 01       | Semester 02      | ✅ Available    |
-| Year 02       | Semester 01      | ✅ Available    |
-| Year 02       | Semester 02      | 🔄 In progress |
-| Year 03       | Semester 01 & 02 | 🔜 Planned     |
-| Year 04       | Semester 01 & 02 | 🔜 Planned     |
+This repository is pre-configured as an **[Obsidian](https://obsidian.md)** vault (`.obsidian/` includes appearance, graph view, and workspace settings).
 
----
-
-## 🤝 Contributing
-
-Found a mistake? Have notes to add? Contributions are warmly welcome!
-
-1. **Fork** this repository
-2. Create a branch: `git checkout -b fix/IS1210-sql-notes`
-3. Make your changes and commit: `git commit -m "Fix: correct SQL JOIN example in IS1210"`
-4. Push and open a **Pull Request**
-
-Please follow the existing folder and file naming conventions when adding new notes.
+1. **Install Obsidian** from [obsidian.md](https://obsidian.md) (Linux, macOS, Windows, Android, or iOS).
+2. **Download or Clone this Repository**:
+   ```sh
+   git clone https://github.com/Kalindu-Sankalpa/University_Notes_UCSC.git
+   ```
+   *(Or use **Code → Download ZIP** and extract it locally.)*
+3. **Open as Vault**:
+   - Launch Obsidian and select **Open folder as vault**.
+   - Select the root `University_Notes_UCSC` directory (the folder containing `.obsidian/`, not a sub-folder).
+   - Choose **Trust author and enable plugins** if prompted.
+4. **Navigate Fast**:
+   - Browse modules in the left file explorer, press `Ctrl+O` / `Cmd+O` for quick switcher, or open Graph View to see connected topics.
 
 ---
 
-## ⚠️ Disclaimer
+## Contributing
 
-These are personal student notes created for study purposes. They are not official UCSC materials. Always cross-reference with your lecturer's slides and the official course content. Lecture PDFs included are sourced from UCSC course materials and are shared here solely for educational use by UCSC students.
+Corrections, missing topic notes, and past papers are always welcome:
 
----
-
-## 📬 Contact
-
-If you have questions or suggestions, feel free to open a [GitHub Issue](../../issues) or reach out via the repository discussions tab.
+1. Fork the repository and create a branch (e.g., `git checkout -b fix/is1210-normalization`).
+2. Follow the existing module folder and Markdown naming style.
+3. Commit your changes and open a Pull Request.
 
 ---
 
-<div align="center">
+## Disclaimer
 
-Made with ❤️ by a UCSC IS student — for every UCSC IS student.
-
-*If this helped you, consider giving the repo a ⭐ — it means a lot!*
-
-</div>
+These are personal student study notes created for educational purposes and are not official UCSC publications. Always cross-check details with your lecturer's slides and official course materials.
