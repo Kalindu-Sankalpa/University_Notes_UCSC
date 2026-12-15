@@ -46,6 +46,8 @@
 	- **Logical Units of Work & ACID:** Atomicity, Consistency preservation, Isolation, and Durability across multi-step Transaction Processing Systems (TPS).
 	- **Append-Only Transaction Logs:** `BFIM` (undo) and `AFIM` (redo) log records connected via `PREV`/`NEXT` pointers to guarantee crash recovery across failures.
 	- **Concurrency Control Anomalies:** Diagnosing Lost Updates, Dirty Reads (Temporary Updates), Incorrect Summaries, Unrepeatable Reads, and Phantom Reads.
+	- **Scheduler Serializability, Locking & 2PL:** Conflict serializability (`read`/`write` conflicts), five-tier lock granularity (DB → Field + escalation), Shared (`S`) / Exclusive (`X`) lock compatibility, Two-Phase Locking (`2PL`), and deadlock guards.
+	- **ANSI SQL Isolation Levels:** Trading throughput vs. anomaly prevention across `READ UNCOMMITTED`, `READ COMMITTED`, `REPEATABLE READ`, `SERIALIZABLE`, and `READ ONLY / SNAPSHOT`.
 
 ---
 

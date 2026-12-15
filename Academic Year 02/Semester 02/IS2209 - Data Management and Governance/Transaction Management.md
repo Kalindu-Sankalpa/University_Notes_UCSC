@@ -1,4 +1,4 @@
-This topic note establishes the engineering foundations of **Transaction Management** across multi-user **Transaction Processing Systems (TPS)**—analyzing the **ACID properties**, SQL `COMMIT` / `ROLLBACK` semantics, append-only **Transaction Logs** (`BFIM` and `AFIM`), and the five **concurrency control anomalies** (Lost Update, Dirty Read, Incorrect Summary, Unrepeatable Read, and Phantom Reads).
+This topic note establishes the engineering foundations of **Transaction Management** across multi-user **Transaction Processing Systems (TPS)**—analyzing the **ACID properties**, SQL `COMMIT` / `ROLLBACK` semantics, append-only **Transaction Logs** (`BFIM` and `AFIM`), the five **concurrency control anomalies**, **DBMS scheduler serializability**, **lock granularity and Shared/Exclusive lock protocols (`2PL`)**, and the **ANSI SQL isolation levels**.
 
 ---
 
@@ -100,6 +100,102 @@ When multi-user transactions run concurrently without strict **Isolation** (lock
 | **Incorrect Summary** | Aggregate scans half-updated transfer window | Multi-row aggregation (`SUM`, `AVG`) | Snapshot isolation (`REPEATABLE READ` / Two-Phase Locking) |
 | **Unrepeatable Read** | Existing row value changes between two reads in $T_1$ | Repeated single-row `SELECT` | `REPEATABLE READ` (MVCC snapshot or shared read locks) |
 | **Phantom Read** | Newly inserted/updated matching rows appear mid-scan | Predicate/Range `WHERE` queries | `SERIALIZABLE` (Predicate / Range Next-Key Locks) |
+
+---
+
+# 5. Concurrency Control, Schedulers & Lock Granularity
+
+Coordinating the simultaneous execution of concurrent transactions in a shared multi-user DBMS without violating database consistency is the domain of **concurrency control**. Even a single transaction updates multiple tables sequentially (leaving the database in a *temporary internal state of inconsistency* between statements), so interleaved schedules must be strictly orchestrated.
+
+## 5.1 The DBMS Scheduler & Conflict Serializability
+- **Scheduler Responsibility:** A specialized DBMS component that interleaves `read(X)` and `write(X)` operations across concurrent transactions ($T_1, T_2, T_3, \dots$) to maximize CPU and disk I/O utilization while preserving **serializability**.
+- **Serializable Schedule:** An interleaved execution schedule is **serializable** if it guarantees the exact same final database state as *some* sequential (serial) execution order (e.g., $T_1 \rightarrow T_2$ or $T_2 \rightarrow T_1$), even though operations overlapped in wall-clock time. Note that *not all arbitrary concurrent schedules are serializable*.
+- **Conflicting Database Operations:** Two operations from different transactions conflict if and only if they access the **same database item $X$** and **at least one of them is a `WRITE` operation**:
+  - `read(X)` and `read(X)` $\rightarrow$ **No conflict** (read-only operations commute freely).
+  - `read(X)` and `write(X)` $\rightarrow$ **Conflict** (read-write / write-read order changes observed values).
+  - `write(X)` and `write(X)` $\rightarrow$ **Conflict** (write-write order determines final surviving value).
+- **Primary Scheduler Algorithms:** Schedulers enforce serializability using **Locking Protocols** (pessimistic concurrency control) or **Timestamping Methods** (ordering transactions deterministically by arrival time).
+
+## 5.2 Locking & Five-Tier Lock Granularity
+A **lock** guarantees controlled access to a database resource for an active transaction, managed transparently by the DBMS **Lock Manager** (`lock` / `unlock` tracking). **Lock Granularity** defines the physical or logical scope of each lock along a concurrency-vs.-overhead spectrum:
+
+![[locking_granularity_and_compatibility.png]]
+
+| Lock Granularity | Lock Scope | Operational Use Cases | Concurrency vs. Overhead Trade-off |
+| :--- | :--- | :--- | :--- |
+| **Database Level** | Entire database locked exclusively | Full cold backups, major schema migrations, massive cross-table batch runs | **Lowest concurrency**; near-zero lock tracking overhead |
+| **Table Level** | Entire relation locked | Bulk table updates, `ALTER TABLE`, `CREATE INDEX`, preventing exhausting lock pool | **Low concurrency**; blocks unrelated rows in the same table |
+| **Page Level** | Fixed-size disk block / page (e.g., $4\text{ KB}$–$16\text{ KB}$) | Standard multi-user buffer pool target balancing contention and metadata cost | **Moderate-high concurrency**; affects sibling tuples co-located on the same page |
+| **Row (Tuple) Level** | Individual record locked | High-throughput OLTP workloads (MySQL InnoDB, PostgreSQL row locks) | **High concurrency**, **high lock manager memory & CPU overhead** |
+| **Field (Attribute) Level** | Single column cell of one row | Theoretical maximum concurrency where disjoint columns update independently | **Highest overhead**; rarely implemented in general-purpose RDBMS engines |
+
+> [!tip] Automatic Lock Escalation
+> Because row-level locks consume significant memory in the Lock Manager table, modern RDBMS engines (such as SQL Server) perform **automatic lock escalation**: when a single session accumulates thousands of row locks on the same page or table, the engine transparently promotes them into coarser **Page-level** or **Table-level** locks to protect memory stability.
+
+---
+
+# 6. Lock Modes, Worked Inventory Guard & Two-Phase Locking (2PL)
+
+## 6.1 Binary Locks vs. Shared (`S`) and Exclusive (`X`) Locks
+- **Binary Locks (`0` / `1`):** A simplistic lock with only two states—*locked (`1`)* or *unlocked (`0`)*. Because a binary lock prevents **two transactions from even reading the same object concurrently** (despite reads never causing concurrency anomalies), it is far too restrictive for production systems.
+- **Shared Lock (`S-Lock` / Read Lock):** Acquired on read operations (`SELECT ... FOR SHARE` or `LOCK IN SHARE MODE`). **Multiple transactions can hold an S-lock simultaneously** on the same row, maximizing read parallelism while blocking writes.
+- **Exclusive Lock (`X-Lock` / Write Lock):** Acquired on mutations (`UPDATE`, `DELETE`, `INSERT`) or explicit pessimistic intent reads (`SELECT ... FOR UPDATE`). **At most one transaction can hold an X-lock** on a row, blocking both `S` and `X` requests until `COMMIT` or `ROLLBACK`.
+
+| Existing Lock Held \ Requested Lock | Shared Lock (`S`) — Read | Exclusive Lock (`X`) — Write |
+| :--- | :--- | :--- |
+| **No Lock** | **Granted** | **Granted** |
+| **Shared Lock (`S`)** | **Granted** (Multiple readers allowed concurrently) | **Blocked / Waits** (Cannot mutate while readers hold `S`) |
+| **Exclusive Lock (`X`)** | **Blocked / Waits** (Cannot read uncommitted dirty state) | **Blocked / Waits** (Single writer rule enforced) |
+
+## 6.2 Worked Trace: `salesco` Lost-Update Stock Guard
+Consider product `'13-Q2/P2'` in `PRODUCT` with current `P_QOH = 10` (`Quantity on Hand`). Cashier A ($T_1$) attempts to sell $6$ units while Cashier B ($T_2$) simultaneously attempts to sell $7$ units. Using `SELECT ... FOR UPDATE` acquires an **Exclusive (`X`) Lock** cleanly preventing negative inventory:
+
+```sql
+-- T1 (Cashier A) and T2 (Cashier B) protect P_QOH = 10 via pessimistic X-Locks
+-- Step t1-t2: T1 acquires X-Lock first
+BEGIN TRANSACTION;
+SELECT P_QOH FROM PRODUCT WHERE P_CODE = '13-Q2/P2' FOR UPDATE; -- Reads 10 (10 >= 6 valid)
+
+-- Step t3: T2 executes SELECT ... FOR UPDATE on '13-Q2/P2' -> BLOCKED waiting for T1
+-- Step t4-t6: T1 updates stock and commits, releasing its X-Lock
+UPDATE PRODUCT SET P_QOH = P_QOH - 6 WHERE P_CODE = '13-Q2/P2'; -- P_QOH -> 4
+INSERT INTO INVOICE ...;
+INSERT INTO LINE ...;
+COMMIT;
+
+-- Step t7-t8: T2 acquires X-Lock, reads committed P_QOH = 4 (4 >= 7 FAILS!)
+ROLLBACK; -- Safely aborts & alerts Cashier B: Insufficient stock
+```
+
+## 6.3 Why Locks Alone Fail: Nonserializability, Two-Phase Locking (`2PL`) & Deadlocks
+Simply wrapping reads and writes with `read_lock` / `write_lock` **does not guarantee serializability** if transactions release locks early!
+
+![[serializability_2pl_and_isolation_levels.png]]
+
+- **Early-Unlock Counterexample ($X=20, Y=30$):** Suppose $T_1$ executes `X := X + Y` and $T_2$ executes `Y := X + Y`:
+  - Serial schedule $T_1 \rightarrow T_2$ yields **$X=50, Y=80$**.
+  - Serial schedule $T_2 \rightarrow T_1$ yields **$X=70, Y=50$**.
+  - If $T_1$ runs `read_lock(Y); read(Y); unlock(Y);` *before* acquiring `write_lock(X)`, and $T_2$ similarly unlocks $X$ early, an interleaved schedule $S$ finishes with **$X=50, Y=50$**—matching *neither* valid serial outcome (**nonserializable**).
+- **Two-Phase Locking (`2PL`) Protocol:** Guarantees conflict-serializability by partitioning every transaction's lock lifecycle into two strict phases:
+  1. **Growing Phase:** A transaction may acquire new locks (`S` or `X`, or upgrade `S` $\rightarrow$ `X`), but **cannot release any lock**.
+  2. **Shrinking Phase:** Once the transaction releases its first lock (typically at `COMMIT`/`ROLLBACK` in *Strict 2PL*), it **cannot acquire any new locks**.
+- **Two Fundamental Problems with Locks:**
+  1. **Non-serializable schedules** $\rightarrow$ Solved strictly by **Two-Phase Locking (`2PL`)**.
+  2. **Deadlocks** $\rightarrow$ `2PL` **does NOT prevent deadlocks** (e.g., $T_1$ locks $Y$ and waits for $X$ while $T_2$ locks $X$ and waits for $Y$). Deadlocks require dedicated **Deadlock Detection** (wait-for graph cycles + victim rollback), **Prevention** (wait-die / wound-wait timestamps), or **Avoidance** mechanisms.
+
+---
+
+# 7. ANSI SQL Isolation Levels & Snapshot Semantics
+
+The **American National Standards Institute (ANSI)** defines four standard SQL **Isolation Levels** allowing engineers to trade strict concurrency isolation against higher multi-user throughput. In addition, engines like Oracle and SQL Server provide non-blocking **Snapshot / Read Only** isolation.
+
+| Isolation Level | Dirty Read Allowed? | Nonrepeatable Read Allowed? | Phantom Read Allowed? | Restrictiveness & Operational Semantics |
+| :--- | :---: | :---: | :---: | :--- |
+| **`READ UNCOMMITTED`** | **Yes** | **Yes** | **Yes** | **Least restrictive:** Transaction can read uncommitted ("dirty") mutations; maximum throughput, lowest safety |
+| **`READ COMMITTED`** | **No** | **Yes** | **Yes** | Blocks dirty reads by exposing only committed values; default in PostgreSQL, Oracle, and SQL Server |
+| **`REPEATABLE READ`** | **No** | **No** | **Yes** *(ANSI)* | Guarantees identical row reads within the transaction; MySQL InnoDB default (blocks phantoms via Next-Key locks) |
+| **`SERIALIZABLE`** | **No** | **No** | **No** | **Most restrictive:** Produces outcomes strictly equivalent to some serial order; blocks dirty, unrepeatable, and phantom reads |
+| **`READ ONLY / SNAPSHOT`** *(Oracle / SQL Server)* | **No** | **No** | **No** | Transaction reads a consistent snapshot committed at transaction start without writers blocking readers |
 
 ---
 
