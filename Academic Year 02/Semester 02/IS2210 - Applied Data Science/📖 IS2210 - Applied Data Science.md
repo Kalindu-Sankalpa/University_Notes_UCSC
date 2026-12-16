@@ -40,6 +40,18 @@
 	- **Design Principles & Pitfalls:** Edward Tufte's data-ink ratio, color theory (sequential, diverging, categorical), and avoiding misleading visualizations.
 	- **Python Visualization Ecosystem:** Hands-on plotting with Matplotlib (OOP vs pyplot), Pandas plotting, Seaborn statistical graphics, and Plotly interactive charts.
 
+4. [[Machine Learning Basics]]
+	- **ML Workflow & Partitioning:** Six-stage iterative ML pipeline, labeled vs unlabeled data, and isolated training (~65%), validation, and test splits.
+	- **Core ML Paradigms:** Supervised, Unsupervised, Semi-Supervised, and Reinforcement Learning selection matrix.
+	- **Generalization Diagnostics:** Underfitting (high bias) vs overfitting (high variance), complexity U-curve, and remediation strategies.
+	- **Unsupervised Discovery:** Clustering (K-Means, Hierarchical, Affinity Propagation), Association Rule Mining (Apriori), and Dimensionality Reduction (PCA).
+
+5. [[Classification & Regression]]
+	- **Classification Formulations:** Binary, multi-class, multi-label, and imbalanced classification paradigms.
+	- **Core Classifiers:** K-Nearest Neighbors (Euclidean, Manhattan, Hamming distances & $K$ selection), Naive Bayes (Bayes' theorem & independence assumption), and Logistic Regression (Sigmoid & 0.5 threshold).
+	- **Regression & Optimization:** Simple/Multiple/Polynomial/Regularized regression, hypothesis space, MSE cost function, and Gradient Descent.
+	- **Evaluation Metrics:** Confusion Matrix (TP/TN/FP/FN), Accuracy, Precision, Recall, $F_1$-Score, ROC-AUC curves, and regression errors (MAE, MSE, RMSE, $R^2$).
+
 ---
 
 # IS2210 Syllabus
