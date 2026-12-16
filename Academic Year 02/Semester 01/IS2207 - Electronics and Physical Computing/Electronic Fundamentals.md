@@ -81,3 +81,10 @@ Advanced fundamentals involve how we view, process, and protect signals:
   - **Low-pass filters:** Allow frequencies below $f_c$ to pass while attenuating high-frequency noise.
   - **High-pass filters:** Allow frequencies above $f_c$ to pass while blocking low-frequency drift or DC offsets.
   - **Decoupling capacitors:** Bypass high-frequency power supply noise to ground near integrated circuit power pins.
+
+---
+
+# Lecture Notes
+
+![[IS2207 - 01. Foundations of Electronics 1.pdf]]
+![[IS2207 - 02. Foundations of Electronics & Signals 2.pdf]]

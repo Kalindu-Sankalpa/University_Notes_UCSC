@@ -55,3 +55,13 @@ As systems become more complex, multiple components are combined into single pac
 # Summary of Component Selection
 
 Understanding these components allows you to begin the **Electronic Circuit Design Process**, which moves from **Conceptual Design** (selecting the right components) to **Simulation** (testing behavior in software) and finally **Prototyping** on a breadboard or PCB. For instance, if you need to drive a high-power motor with a tiny microcontroller signal, you might choose a **MOSFET** as a switch or a **Darlington Transistor Pair** for high current gain.
+
+---
+
+# Lecture Notes
+
+![[IS2207 - 03. Electronic Components - Passive Components.pdf]]
+![[IS2207 - 04. Electronic Components - RCL.pdf]]
+![[IS2207 - 05. Electronic Components - Diodes & Transistors.pdf]]
+![[IS2207 - 06. Electronic Components - FETs & Thyristors.pdf]]
+![[IS2207 - 07. Operational Amplifiers (Op-Amps).pdf]]

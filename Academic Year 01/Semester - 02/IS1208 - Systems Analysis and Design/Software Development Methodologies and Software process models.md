@@ -61,3 +61,4 @@ In the context of building a house, the **"Process"** consist of the stages a co
 # Lecture Notes
 
 ![[IS1208 - Modelling System Requirements.pdf]]
+![[IS1208 - Software Process Models.pdf]]

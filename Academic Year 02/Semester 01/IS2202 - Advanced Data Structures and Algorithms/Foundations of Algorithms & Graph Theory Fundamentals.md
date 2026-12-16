@@ -157,3 +157,10 @@ A **Spanning Tree** of a connected graph $G = (V, E)$ is a subgraph that include
 2. **Social Networks:** Modeling users as vertices and friendships/follows as edges for community detection and influence analysis.
 3. **Database Systems & Knowledge Graphs:** Using graph databases (e.g., Neo4j) to represent highly interconnected entities.
 4. **Electronic Circuit Design:** Checking planarity of circuits to print non-overlapping conductive tracks on printed circuit boards (PCBs).
+
+---
+
+# Lecture Notes
+
+![[IS2202 - 01. Introduction to ADSA.pdf]]
+![[IS2202 - 06. Graph Algorithms.pdf]]

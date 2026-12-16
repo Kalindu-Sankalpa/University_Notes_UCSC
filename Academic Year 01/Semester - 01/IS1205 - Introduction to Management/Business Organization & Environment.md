@@ -40,3 +40,10 @@ Managers use several frameworks to understand their environment and gain a compe
     3. **Bargaining Power of Buyers (Customers):** The influence customers have on pricing and quality.
     4. **Threat of Substitutes:** The likelihood of customers switching to alternative products.
     5. **Rivalry Among Competitors:** The intensity of competition between existing firms in the industry.
+
+---
+
+# Lecture Notes
+
+![[2025 IS Management L1 L2 L3 LMS.pdf]]
+![[2025 - Management- Ethics and Professionalism  Busines Strategies L5 L6 L7 -VLE.pdf]]

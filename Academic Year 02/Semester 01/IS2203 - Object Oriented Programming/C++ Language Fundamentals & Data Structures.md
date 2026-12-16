@@ -152,3 +152,9 @@ int main() {
     return 0;
 }
 ```
+
+---
+
+# Lecture Notes
+
+![[IS2203 - 02. Data Types, Structures and Classes.pdf]]

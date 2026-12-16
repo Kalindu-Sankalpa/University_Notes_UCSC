@@ -58,3 +58,9 @@ TDD is an iterative approach where you **write a test before writing the actual 
 
 - **Black Box Testing:** Focuses on functionality based on specifications and requirements without peering into the internal code. The tester knows _what_ the software should do but not _how_ it does it.
 - **White Box Testing:** Also known as structural testing, it tests the internal structures, workings, and logic of the application.
+
+---
+
+# Lecture Notes
+
+![[12.Testing.pdf]]

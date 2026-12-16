@@ -210,3 +210,11 @@ Hashing is a versatile tool used across many security domains:
 ## 4.4. Important Distinction: Hashing vs. Encryption
 
 Unlike encryption, hashing is generally **not meant to be reversible**. While encryption is used to hide information so it can be read later by an authorized party, hashing is used to create a permanent, unique identifier for a piece of data to prove it hasn't been tampered with.
+
+---
+
+# Lecture Notes
+
+![[IS2204 - 02. Hash Functions.pdf]]
+![[IS2204 - 03. Symmetric Key Encryption.pdf]]
+![[IS2204 - 04. Asymmetric Key.pdf]]

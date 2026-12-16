@@ -28,3 +28,9 @@ These notes highlight a specific four-step method for identifying processes to b
 2. **Identify Functions:** List what the organization _does_ (e.g., purchasing, sales). Analysts often use reference models like ITIL or APQC as a starting point.
 3. **Construct Case/Function Matrices:** Create a grid with case types as columns and functions as rows. An "X" is placed where a function applies to a specific case.
 4. **Identify Processes:** Group these "X" marks into distinct processes using guidelines. For example, you might split a process if it has different flow objects (like a mortgage application vs. a monthly payment) or if it is performed differently in different locations.
+
+---
+
+# Lecture Notes
+
+![[IS2206 - 04. L03 - Process Identification.pdf]]

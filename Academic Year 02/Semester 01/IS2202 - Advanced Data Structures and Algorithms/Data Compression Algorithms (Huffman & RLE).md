@@ -87,3 +87,9 @@ where $d_T(c)$ denotes the depth (codeword length) of character $c$ in tree $T$.
   - Original: `A B C D E` (5 bytes)
   - Encoded: `A1 B1 C1 D1 E1` (10 bytes $\to$ **100% size expansion!**)
 - **Applications:** Fax transmission (CCITT standards), monochrome images, BMP and TIFF image run compression.
+
+---
+
+# Lecture Notes
+
+![[IS2202 - 08. Data Compression Algorithms (Huffman & RLE).pdf]]

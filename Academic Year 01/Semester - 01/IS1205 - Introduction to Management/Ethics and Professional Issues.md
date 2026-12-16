@@ -32,3 +32,10 @@ The sources highlight specific responsibilities in the digital age:
 
 - **10 Commandments of Computer Ethics:** These include rules such as "Thou shalt not use a computer to harm other people" and "Thou shalt not interfere with other people's computer work".
 - **Conducting Business on the Internet:** Before taking action, managers should ask if they are coloring facts to bias a message, if anyone will be harmed, or if they feel the need to rationalise their behavior. If the answer to any of these is "yes," the action should be reconsidered.
+
+---
+
+# Lecture Notes
+
+![[2025 -Management- Ethics and Professionalism L5 LMS.pdf]]
+![[2025 - Management- Ethics and Professionalism  Busines Strategies L5 L6 L7 -VLE.pdf]]

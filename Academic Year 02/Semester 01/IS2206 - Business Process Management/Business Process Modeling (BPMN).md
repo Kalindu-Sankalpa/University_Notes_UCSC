@@ -41,3 +41,9 @@ To maintain professional standards, analysts follow specific naming conventions:
 - **Activity Labels:** Must begin with a verb followed by a noun (e.g., "Approve request").
 - **Event Labels:** Should begin with a noun and end with a past participle verb (e.g., "Invoice sent").
 - **Length:** Labels should generally be under five words to ensure the diagram remains clear.
+
+---
+
+# Lecture Notes
+
+![[IS2206 - 05. L04 - BPMN.pdf]]

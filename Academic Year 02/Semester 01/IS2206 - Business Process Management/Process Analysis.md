@@ -19,3 +19,9 @@ This focuses on measurable data to provide a solid basis for decision-making reg
 # 3. The Devil’s Quadrangle
 
 Analysts must balance four competing performance dimensions: **Time** (duration), **Cost** (expenses), **Quality** (accuracy), and **Flexibility** (adaptability). Improving one dimension often comes at the expense of another, creating a "devilish" optimization challenge.
+
+---
+
+# Lecture Notes
+
+![[IS2206 - 07. L06 Process Analysis.pdf]]

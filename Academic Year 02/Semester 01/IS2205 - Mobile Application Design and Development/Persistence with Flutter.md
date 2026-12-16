@@ -60,3 +60,9 @@ enum DataSource {
 ```
 
 This enables a **cleaner implementation** when building UI menus (like a `PopupMenuButton`) to switch between persistence types.
+
+---
+
+# Lecture Notes
+
+![[IS2205 - 13. Week-13-Notes.pdf]]

@@ -60,3 +60,9 @@ Cross-cultural factors significantly increase communication difficulties due to 
 - **Low-Context Cultures:** (e.g., U.S.) rely primarily on written and spoken words.
 
 For **IT and software professionals**, effective communication is highlighted as a critical skill for successful project management and building inclusive, productive workplaces.
+
+---
+
+# Lecture Notes
+
+![[Lesson 08 - Communication.pdf]]

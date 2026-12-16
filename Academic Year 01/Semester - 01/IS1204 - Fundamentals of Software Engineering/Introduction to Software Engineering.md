@@ -60,3 +60,9 @@ Software engineers have a professional responsibility that goes beyond technical
 - Recognizing **ethical issues** critical to the field.
 - Adhering to professional standards for **technical excellence** and **sustainable development**.
 - Ensuring the safety and dependability of systems that impact human lives.
+
+---
+
+# Lecture Notes
+
+![[1. Introduction - Part 1.pdf]]

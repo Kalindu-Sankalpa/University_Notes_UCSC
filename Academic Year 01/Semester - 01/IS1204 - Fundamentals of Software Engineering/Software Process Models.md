@@ -64,3 +64,9 @@ Selecting a model depends on the project context:
 - **Iterative:** Large-scale projects with multiple modules (like web services).
 - **Spiral:** Complex, large-scale projects with significant risks.
 - **Agile:** Best for projects with uncertain or rapidly changing requirements.
+
+---
+
+# Lecture Notes
+
+![[3.ProcessModels.pdf]]

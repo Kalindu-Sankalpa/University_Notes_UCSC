@@ -58,3 +58,9 @@ Open-source development is an approach where the **source code is published and 
     - **GPL (GNU General Public License):** Reciprocal; if you use it, your new software must also be open source.
     - **LGPL (Lesser GPL):** Allows linking to open-source code without forced disclosure of your own source code.
     - **BSD (Berkeley Standard Distribution):** Non-reciprocal; you can use the code in proprietary, closed-source systems.
+
+---
+
+# Lecture Notes
+
+![[11.DesingImplementation.pdf]]

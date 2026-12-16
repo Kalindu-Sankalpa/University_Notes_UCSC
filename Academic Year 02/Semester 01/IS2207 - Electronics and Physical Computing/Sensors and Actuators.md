@@ -63,3 +63,9 @@ When connecting these devices to an Arduino or ESP32, several technical factors 
     - **UART:** Serial communication for GPS or wireless modules.
 - **Driver Circuits:** High-power actuators (motors, solenoids) require separate power supplies and driver circuits to prevent damage to the microcontroller.
 - **PWM (Pulse Width Modulation):** A technique used to control the average power delivered to an actuator, such as dimming an LED or setting a servo's angle.
+
+---
+
+# Lecture Notes
+
+![[IS2207 - 14. Sensors & Actuators Interfacing.pdf]]

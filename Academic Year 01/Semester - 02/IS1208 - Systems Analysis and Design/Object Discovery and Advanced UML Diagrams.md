@@ -45,3 +45,9 @@ Beyond class and activity diagrams, UML 2.0 includes specialized views for speci
 - **Naming Rule:** **U**pperCamelCase for Classes; **l**owerCamelCase for Objects.
 
 Does this help clarify how we "find" the objects? We can move on to **Week 12** next, which focuses on **Object Interaction and Sequence Modeling**.
+
+---
+
+# Lecture Notes
+
+![[IS1208 - Object Discovery and Advanced UML Diagrams.pdf]]

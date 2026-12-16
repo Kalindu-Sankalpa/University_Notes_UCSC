@@ -59,3 +59,9 @@ DLP tools are used to identify and block sensitive content from leaving an organ
 - **Workflow:** Involves classifying data, determining confidentiality levels, and developing security rules.
 - **Architecture:** DLP monitors data in three states: **At rest** (stored), **In motion** (moving across networks), and **In use** (actively being accessed at endpoints).
 - **Compliance:** Policies often incorporate legal standards like **GDPR** (data minimization), **HIPAA** (health records), or **ISO/IEC 27001**.
+
+---
+
+# Lecture Notes
+
+![[IS2204 - 05. eMail and Document Security.pdf]]

@@ -62,3 +62,9 @@ While management focuses on **"doing things right"** (efficiency and processes),
 - **Transformational:** Visionary leaders who inspire followers to transcend their own interests for the good of the organization.
 - **Transactional:** Focuses on the exchange (rewards/punishment) between leader and follower.
 - **Entrepreneurial:** Leaders who are risk-takers and focused on innovation and change.
+
+---
+
+# Lecture Notes
+
+![[2025 - Motivation-Leadership new.pdf]]

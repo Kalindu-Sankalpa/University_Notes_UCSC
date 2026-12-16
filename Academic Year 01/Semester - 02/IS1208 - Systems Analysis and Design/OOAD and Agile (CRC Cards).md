@@ -51,3 +51,9 @@ Instead of using complex software tools, this technique uses **4x6 index cards**
     - _Too many collaborators?_ → High Coupling (Simplify it).
 
 - **The Bridge:** It links the **"What is it?"** (Structure) to the **"How does it talk?"** (Behavior).
+
+---
+
+# Lecture Notes
+
+![[IS1208 - OOAD and Agile (CRC Cards).pdf]]

@@ -62,3 +62,9 @@ Your sources highlight several tools for this purpose:
 - **VirusTotal:** Cross-references files against dozens of scanning engines.
 - **ANY.RUN:** An interactive sandbox for real-time behavioral observation.
 - **Hybrid Analysis:** A service combining both static and dynamic analysis.
+
+---
+
+# Lecture Notes
+
+![[IS2204 - 10. Systems Security (Malware, Firewalls, IDS).pdf]]

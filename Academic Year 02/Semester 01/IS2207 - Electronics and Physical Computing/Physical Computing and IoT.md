@@ -80,3 +80,12 @@ Blynk allows users to build mobile apps and web dashboards to control hardware r
 - **Templates:** Define the data model for your devices.
 - **Datastreams:** Use **Virtual Pins (V0, V1, etc.)** to send or receive data between the ESP32 and the app.
 - **Widgets:** Visual elements like Gauges for displaying sensor data or Switches for controlling actuators.
+
+---
+
+# Lecture Notes
+
+![[IS2207 - 12. Physical Computing & Arduino.pdf]]
+![[IS2207 - 15. IoT & ESP32 Programming Options.pdf]]
+![[IS2207 - 16. IoT Architecture & Cloud Computing.pdf]]
+![[IS2207 - 17. Embedded AI & ML with ESP32.pdf]]

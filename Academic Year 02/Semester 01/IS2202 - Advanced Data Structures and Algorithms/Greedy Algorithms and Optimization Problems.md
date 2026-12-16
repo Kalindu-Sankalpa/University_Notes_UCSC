@@ -87,3 +87,9 @@ $$\text{Time Complexity: } O(n \log n) \text{ (dominated by the sorting step)}$$
 
 > [!warning] Why Greedy Fails for 0-1 Knapsack
 > In the **0-1 Knapsack Problem**, items cannot be divided ($x_i \in \{0, 1\}$). If we greedily take the highest ratio item, we might leave empty capacity in the knapsack that cannot be filled by remaining large items, resulting in a suboptimal total value. Therefore, 0-1 Knapsack requires **Dynamic Programming** ($O(n W)$) rather than a greedy strategy.
+
+---
+
+# Lecture Notes
+
+![[IS2202 - 07. Greedy Algorithms.pdf]]

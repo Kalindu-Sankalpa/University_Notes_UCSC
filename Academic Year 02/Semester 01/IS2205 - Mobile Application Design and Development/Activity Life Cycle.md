@@ -32,3 +32,9 @@ Sometimes the system must kill an activity to reclaim memory. To handle this, An
 - **Entire Lifetime:** Between `onCreate()` and `onDestroy()`.
 - **Visible Lifetime:** Between `onStart()` and `onStop()`.
 - **Foreground (Interactive) Lifetime:** Between `onResume()` and `onPause()`.
+
+---
+
+# Lecture Notes
+
+![[IS2205 - 04. Week 5 Note.pdf]]

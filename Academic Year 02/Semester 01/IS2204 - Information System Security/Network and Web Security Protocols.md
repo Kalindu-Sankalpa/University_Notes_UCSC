@@ -53,3 +53,10 @@ Unlike TLS, which secures specific applications, **IPSec** operates at the **Net
 # 6. Enhancing Web Trust: HSTS
 
 To prevent protocol downgrade attacks (forcing a connection from HTTPS to insecure HTTP), web servers use **HSTS (HTTP Strict Transport Security)**. This policy instructs browsers to interact with the site **only** via HTTPS.
+
+---
+
+# Lecture Notes
+
+![[IS2204 - 06. TLS.pdf]]
+![[IS2204 - 09. Network Security Protocols.pdf]]

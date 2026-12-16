@@ -51,3 +51,9 @@ An architectural pattern is a **reusable solution** to a commonly occurring prob
 - **Repository Architecture:** Describes how components share data through a **central database**. This is ideal for systems managing large volumes of shared information.
 - **Client-Server Architecture:** A distributed model where stand-alone **servers** provide specific services (like data management) to a set of **clients**.
 - **Pipe and Filter Architecture:** Organizes processing into discrete components (**filters**) that perform one transformation. Data flows through "pipes" from one component to the next
+
+---
+
+# Lecture Notes
+
+![[10.Architechtural_Design.pdf]]

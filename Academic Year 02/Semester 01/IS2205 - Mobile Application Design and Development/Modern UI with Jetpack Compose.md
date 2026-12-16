@@ -32,3 +32,10 @@ Compose uses the **Decorator Pattern** to handle styling rather than inline XML 
 
 - **Decoupling:** In Compose, UI elements typically do not hold or modify their own data.
 - **State Hoisting:** Components accept a **data state value** as a parameter and expose execution events (like a button click) upward as **Kotlin lambdas**. This makes the View decoupled from the control logic and highly reusable.
+
+---
+
+# Lecture Notes
+
+![[IS2205 - 06. Week 6 Note.pdf]]
+![[IS2205 - 05. Companion Note.pdf]]

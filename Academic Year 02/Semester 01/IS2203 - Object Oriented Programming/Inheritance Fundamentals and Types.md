@@ -143,3 +143,9 @@ int main() {
     return 0;
 }
 ```
+
+---
+
+# Lecture Notes
+
+![[IS2203 - 09. Inheritance.pdf]]

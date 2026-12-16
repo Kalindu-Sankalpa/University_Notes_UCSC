@@ -57,3 +57,10 @@ Despite its innovation, Bitcoin faces significant hurdles:
 - **Volatility:** The value of the currency can fluctuate drastically.
 - **Anonymity:** While identities are pseudo-anonymous, heuristics allow researchers to cluster identities and track spending patterns.
 - **Taxation and Regulation:** Many legal questions regarding trade and illicit use remain unanswered.
+
+---
+
+# Lecture Notes
+
+![[IS2204 - 07. Credit Card Payment.pdf]]
+![[IS2204 - 08. Crypto Currency.pdf]]

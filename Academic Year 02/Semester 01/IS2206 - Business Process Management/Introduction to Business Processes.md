@@ -36,3 +36,9 @@ Organizations generally manage three types of processes to meet operational and 
 
 - **Functional:** Happens within a single department (e.g., a "Payroll" process entirely within HR).
 - **Cross-Functional:** Involves multiple departments working toward a common goal. For example, **Order-to-Cash** involves Sales, Finance, and Delivery departments.
+
+---
+
+# Lecture Notes
+
+![[IS2206 - 02. L01 Business Processes in Action.pdf]]

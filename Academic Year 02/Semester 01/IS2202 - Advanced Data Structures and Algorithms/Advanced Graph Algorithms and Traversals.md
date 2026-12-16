@@ -129,3 +129,9 @@ A **Strongly Connected Component** of a directed graph $G = (V, E)$ is a maximal
 4. Output the vertices in each tree of the resulting DFS forest as a separate Strongly Connected Component.
 
 $$\text{Time Complexity: } \Theta(V + E)$$
+
+---
+
+# Lecture Notes
+
+![[IS2202 - 06. Graph Algorithms.pdf]]

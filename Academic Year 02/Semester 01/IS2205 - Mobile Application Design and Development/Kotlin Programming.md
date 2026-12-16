@@ -166,3 +166,9 @@ fun divide() {
 fun checkParam(arg: String?) {
   
 ```
+
+---
+
+# Lecture Notes
+
+![[IS2205 - 02. Week-2-3.pdf]]

@@ -86,3 +86,14 @@ Agile operates in short, time-boxed cycles called **Sprints or Iterations**, typ
 # 6 When to Use Agile?
 
 Agile is recommended for projects that have **changing or unclear requirements**, require **fast delivery**, or are **user-focused** (like UI/UX heavy apps). It is also ideal for custom system development within an organization.
+
+---
+
+# Lecture Notes
+
+![[1. What is Agile.pdf]]
+![[2. Agile Manifesto.pdf]]
+![[3. Agile Development Life Cycle.pdf]]
+![[4. Agile Advantages and Disadvantages.pdf]]
+![[4.Agile Software Engineering_Part 1.pdf]]
+![[5. Agile Vs Traditional Software development Approaches.pdf]]

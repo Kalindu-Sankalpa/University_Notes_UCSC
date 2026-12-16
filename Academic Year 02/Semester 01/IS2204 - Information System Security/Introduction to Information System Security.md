@@ -74,3 +74,9 @@ System defense is implemented through four primary controls:
 # 8. The "MOM" Principle and User Responsibility
 
 For an attack to occur, a perpetrator needs **Method** (skills/tools), **Opportunity** (time/access), and **Motive** (the reason for the attack). Ultimately, your sources emphasize that **"Sec_rity is not Complete without U"**. As a user, you are responsible for the protection of the hardware, software, data, and services you own or manage.
+
+---
+
+# Lecture Notes
+
+![[IS2204 - 01. Introduction.pdf]]

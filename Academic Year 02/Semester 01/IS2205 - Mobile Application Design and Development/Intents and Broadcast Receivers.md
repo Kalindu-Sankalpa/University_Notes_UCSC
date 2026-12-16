@@ -38,3 +38,10 @@ An intent typically contains several pieces of information used by the system to
 
 - **Function:** They allow applications to receive and respond to broadcast messages from the **Android system** (like "boot completed" or "charging started") or from other apps (custom broadcasts).
 - **Mechanism:** A **Publisher** sends an event through a system **Broker**, which then notifies all **Subscribers** (receivers) that have registered interest in that specific event.
+
+---
+
+# Lecture Notes
+
+![[IS2205 - 07. Week-7-Note.pdf]]
+![[IS2205 - 10. Companion-Note.pdf]]

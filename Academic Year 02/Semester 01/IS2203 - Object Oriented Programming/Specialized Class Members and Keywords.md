@@ -151,3 +151,9 @@ int main() {
     return 0;
 }
 ```
+
+---
+
+# Lecture Notes
+
+![[IS2203 - 06. Constructors and Destructors (Part 3).pdf]]

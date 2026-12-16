@@ -116,3 +116,9 @@ The comprehensive list of covered topics for the **IS1206 - Mathematics for Comp
 	- **Relations:** Representing connections via Roster form, Set-Builder form, Arrow diagrams, and Tables.
 	- **Functions:** Defining functions where every input has a unique output, and identifying the **Domain, Co-domain, and Range**.
 	- **Function Composition:** Defining **composite functions (f ∘ g)** and understanding properties like associativity and identity.
+
+---
+
+# Interactive Artifacts
+
+- [[Artifacts/mindmap.html|Interactive Course Mindmap]]

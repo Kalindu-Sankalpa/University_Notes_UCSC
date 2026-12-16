@@ -77,3 +77,12 @@ Unlike combinational circuits, sequential logic includes **memory**. Its output 
 The **555 Timer** is a versatile IC used for pulse generation and timing. Internally, it contains two comparators, an **SR flip-flop**, and a voltage divider.
 
 - **Astable Mode:** The IC has no stable state and continuously toggles between HIGH and LOW, acting as an **oscillator** for flashing LEDs or generating clock pulses.
+
+---
+
+# Lecture Notes
+
+![[IS2207 - 08. Digital Electronics 1.pdf]]
+![[IS2207 - 09. Digital Electronics 2.pdf]]
+![[IS2207 - 10. Digital Electronics 3.pdf]]
+![[IS2207 - 11. Digital Electronics 4.pdf]]

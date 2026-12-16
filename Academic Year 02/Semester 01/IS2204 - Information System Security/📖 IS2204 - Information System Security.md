@@ -62,3 +62,10 @@ This area covers the threats that compromise systems and the tools used to stop 
 - **Zero-Knowledge Proofs:** Methods to prove you know a secret without revealing it (e.g., the "Cave" analogy).
 - **Modern Standards:** The shift from **SAML** (legacy/enterprise) to **OpenID Connect** (modern/social login).
 - **Passwordless Future:** The use of **FIDO2, WebAuthn, and Passkeys** to replace typed secrets.
+
+---
+
+# Additional Lecture Decks (Risk Management)
+
+![[IS2204 - 12. Risk Identification and Assessment.pdf]]
+![[IS2204 - 13. Risk Treatment and Security Operations.pdf]]

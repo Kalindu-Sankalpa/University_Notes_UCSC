@@ -96,3 +96,13 @@ By the end of these lessons, you should be able to:
 	- **Stateful Persistence:** Leveraging the **StatefulWidget** lifecycle to maintain state and perform initial data loads before the UI is rendered.
 	- **Cloud Integration with Firebase:** Mastering the setup process, including web console configuration, managing **google-services.json**, and handling the necessary dependencies in **pubspec.yaml**.
 	- **Advanced Implementation:** Working with **Enums** to create clean, manageable code for switching between different data sources.
+
+---
+
+# Ethics, Privacy & Industry Readings (Week 14)
+
+![[IS2205 - 18. Note-Week-14.pdf]]
+![[IS2205 - 14. GDPR and CCPA.pdf]]
+![[IS2205 - 15. Telecommunication Trends.pdf]]
+![[IS2205 - 16. Ethics in mobile app development.pdf]]
+![[IS2205 - 17. Mobile Phone Addiction.pdf]]

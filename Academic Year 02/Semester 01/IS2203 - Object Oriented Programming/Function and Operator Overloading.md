@@ -147,3 +147,10 @@ int main() {
     return 0;
 }
 ```
+
+---
+
+# Lecture Notes
+
+![[IS2203 - 07. Function & Operator Overloading.pdf]]
+![[IS2203 - 08. Operator Overloading & Data Conversion.pdf]]

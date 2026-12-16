@@ -139,3 +139,9 @@ int main() {
     return 0;
 }
 ```
+
+---
+
+# Lecture Notes
+
+![[IS2203 - 03. Working with Classes.pdf]]

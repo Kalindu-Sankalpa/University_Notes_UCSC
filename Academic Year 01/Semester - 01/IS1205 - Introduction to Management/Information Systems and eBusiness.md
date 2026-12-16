@@ -41,3 +41,9 @@ The internet has introduced entirely new ways of conducting business:
 - **E-Branding and Extensions:** Companies like Priceline.com leveraged digital platforms to disrupt diverse sectors including airline tickets, groceries, and home mortgages.
 - **Price Disruption:** Consumers now use **intelligent agents** (e.g., PriceSCAN) to instantly find the lowest prices across the web.
 - **New Pricing Models:** Some businesses earn profit primarily through **advertisements** while offering products at lower-than-cost prices, or use "buy-cycle" schedules where prices drop as more buyers join a group.
+
+---
+
+# Lecture Notes
+
+![[2025 - IS New-Marketing_Lecture 6 7 8 VLE.pdf]]

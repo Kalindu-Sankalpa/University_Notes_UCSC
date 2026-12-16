@@ -43,3 +43,9 @@ Sequence diagrams are a critical part of UML used extensively by developers to m
 - **Class Diagrams:** Describe the static structure of the system by showing its classes, attributes, operations, and the relationships between objects.
 - **Use Case Diagrams:** Show the interactions between the system and its external environment (actors).
 - **State Diagrams:** Describe how the system behaves in response to internal or external events.
+
+---
+
+# Lecture Notes
+
+![[9.System_Modeling_PartI.pdf]]

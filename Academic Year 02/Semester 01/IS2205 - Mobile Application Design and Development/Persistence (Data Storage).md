@@ -34,3 +34,9 @@ For complex, structured data, Android uses relational databases.
     - **Entities:** Represent tables in your database.
     - **DAO (Data Access Object):** Contains the methods used for accessing the database (e.g., using a DAO to insert a new object like a "Color" into the database).
     - **Database:** Serves as the main access point for the connection to your app's persisted data.
+
+---
+
+# Lecture Notes
+
+![[IS2205 - 09. Week-9-Note.pdf]]

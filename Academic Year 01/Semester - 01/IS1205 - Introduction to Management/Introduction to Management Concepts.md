@@ -74,3 +74,9 @@ A key component of human skills is **Emotional Intelligence**, defined as the ab
 3. **Motivation:** Working hard and persevering through challenges.
 4. **Empathy:** Understanding the emotions of others.
 5. **Social skills:** Building rapport and good relationships.
+
+---
+
+# Lecture Notes
+
+![[2025 IS Management L1 L2 L3 LMS.pdf]]

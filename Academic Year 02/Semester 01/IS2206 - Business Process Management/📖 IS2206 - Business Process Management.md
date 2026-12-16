@@ -37,3 +37,10 @@ Upon completing these lessons, you should be able to:
 
 ## 🎯 Exam Preparation
 * 📑 [[IS2206 - BPM Exam Revision & Quick Reference Guide|Exam Revision & Quick Reference Guide]]
+
+---
+
+# Reference Materials & Additional Lectures
+
+![[IS2206 - 01. ReferenceMaterials.pdf]]
+![[IS2206 - 10. L09 Benchmarking.pdf]]

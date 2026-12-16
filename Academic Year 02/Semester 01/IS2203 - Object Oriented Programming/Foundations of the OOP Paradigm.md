@@ -224,3 +224,9 @@ C++ was developed as an enhancement to the C language to include the object-orie
     - **Life-cycle Control:** It allows the explicit creation and destruction of objects while programming.
     - **Portability:** It is machine-independent but platform-dependent.
 - **Major Updates:** The language has been updated significantly over time, notably with the releases of C++11, C++14, and C++17.
+
+---
+
+# Lecture Notes
+
+![[IS2203 - 01. Introduction to OOP & C++.pdf]]

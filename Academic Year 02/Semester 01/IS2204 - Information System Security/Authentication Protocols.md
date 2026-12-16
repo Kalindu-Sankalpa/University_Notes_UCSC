@@ -49,3 +49,9 @@ The industry is moving toward removing typed secrets entirely to eliminate phish
 
 - **CAPTCHA:** Designed to answer "Are you human at all?" rather than "Who are you?". Modern versions use passive behavioral analysis instead of visual puzzles.
 - **Decentralized Identity (DID):** A user-owned, cryptographically verifiable identifier that requires no central issuing authority. This forms the basis of **"self-sovereign identity,"** where credentials can be checked by any verifier without contacting the original issuer.
+
+---
+
+# Lecture Notes
+
+![[IS2204 - 11. Authentication Protocols.pdf]]

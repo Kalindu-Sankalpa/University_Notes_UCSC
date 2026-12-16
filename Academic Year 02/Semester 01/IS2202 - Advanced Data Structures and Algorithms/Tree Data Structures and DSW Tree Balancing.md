@@ -119,3 +119,9 @@ $$m = 2^{\lfloor \log_2(n+1) \rfloor} - 1$$
 A **Multiway Search Tree (m-way tree)** generalizes binary search trees by allowing nodes to store up to $m-1$ keys and branch out to $m$ children.
 
 - Multiway trees dramatically reduce the overall height of the tree, laying the foundation for **B-Trees** and disk-optimized database indexing structures.
+
+---
+
+# Lecture Notes
+
+![[IS2202 - 03. Tree Data Structures and DSW Balancing.pdf]]

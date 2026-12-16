@@ -26,3 +26,9 @@ A BPMS acts as the leading application infrastructure to support these phases.
 - **Model-Driven Approach:** It allows business and IT professionals to work together more collaboratively during implementation than other methods.
 - **Reporting and Analysis:** BPMS features include **Process Reporting**, which generates reports and graphs based on KPIs to identify inefficient processes, bottlenecks, and unproductive employees.
 - **Workflow Management:** It focuses on streamlining the coordination of tasks related to the work a business does.
+
+---
+
+# Lecture Notes
+
+![[IS2206 - 09. Lesson 08 - Process Implementation And Automation.pdf]]

@@ -32,3 +32,9 @@ Ford’s manual Accounts Payable process was inefficient, requiring 500 clerks. 
 
 - **The Redesign:** Ford used Business Process Re-engineering (BPR) to create a digital database.
 - **The Result:** When goods arrived, Material Control matched them against the digital order immediately; if they matched, the computer authorized payment automatically. This eliminated the need for invoices and significantly reduced staff.
+
+---
+
+# Lecture Notes
+
+![[IS2206 - 08. L07 Process Redesign.pdf]]

@@ -87,3 +87,14 @@ Overall, the module aims to provide you with a robust framework for designing so
 	*   **Virtual Functions:** Achieving **late binding** (runtime decision-making).
 	*   **Pure Virtual Functions and Abstract Classes:** Creating "blueprint" classes that cannot be instantiated.
 	*   **Method Hiding:** Understanding how derived methods can accidentally hide base class functions.
+
+---
+
+# Course Introduction & Additional Lecture Decks
+
+![[IS2203 - 00. Course Introduction.pdf]]
+![[IS2203 - 11. Encapsulation.pdf]]
+![[IS2203 - 12. Abstraction.pdf]]
+![[IS2203 - 13. Composition.pdf]]
+![[IS2203 - 14. Templates.pdf]]
+![[IS2203 - 15. Exception Handling.pdf]]

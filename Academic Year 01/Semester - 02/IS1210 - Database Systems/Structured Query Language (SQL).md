@@ -196,3 +196,5 @@ DCL provides the mechanism to ensure only authorized users can access the databa
 ![[IS1210 - SQL DDL.pdf]]
 ![[IS1210 - SQL DML Part 1.pdf]]
 ![[IS1210 - SQL DML Part 2.pdf]]
+![[IS1210 - Indexes and Views.pdf]]
+![[IS1210 - TCL & DCL.pdf]]

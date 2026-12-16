@@ -65,3 +65,10 @@ Organizational planning follows a structured hierarchy:
 - **Mission Statement:** The broad goal based on the organization's purpose.
 - **Strategic Plans:** Long-term, wide-scope plans designed to meet broad goals.
 - **Operational Plans:** Detailed plans for daily implementation of strategic goals.
+
+---
+
+# Lecture Notes
+
+![[2025 - Management- Ethics and Professionalism  Busines Strategies L5 L6 L7 -VLE.pdf]]
+![[2025 - IS New-Marketing_Lecture 6 7 8 VLE.pdf]]

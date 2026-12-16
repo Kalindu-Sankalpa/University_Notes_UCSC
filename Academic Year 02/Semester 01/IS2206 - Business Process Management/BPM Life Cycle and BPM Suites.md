@@ -21,3 +21,9 @@ The **BPM Life Cycle** is a continuous, circular process used to manage and impr
 # 3. Business Process Management Suites (BPMS)
 
 A BPMS is the technical infrastructure that supports this entire life cycle. It provides a model-driven approach that allows business and IT professionals to collaborate on process discovery, design, implementation, and monitoring. Key features often include process modeling, reporting, and workflow management.
+
+---
+
+# Lecture Notes
+
+![[IS2206 - 03. L02 BPM Cycle and BPM Suites.pdf]]

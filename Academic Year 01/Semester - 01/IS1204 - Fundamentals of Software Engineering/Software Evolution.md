@@ -50,3 +50,9 @@ Configuration management is the process of managing a changing software system b
 - **System Integration:** Building a system version by compiling and linking specific component versions.
 - **Problem Tracking:** Allowing users to report bugs and allowing developers to track who is fixing them.
 - **Configuration Database:** A central database used to record all CM information, such as which platform a version requires or which components are affected by a specific change.
+
+---
+
+# Lecture Notes
+
+![[13.Software Evolution.pdf]]

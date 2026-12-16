@@ -103,3 +103,9 @@ Change cannot be forced purely through top-down mandates; **"people change by be
 - **Enabling Environment:** Providing the necessary tools, training, psychological safety, and clear action plans for employees to succeed.
 - **Incentivization & Recognition:** Designing positive incentives, recognition programs, and rewards that celebrate milestones and reinforce desired behaviors.
 - **Core Summary:** Successful process improvement requires successful change management.
+
+---
+
+# Lecture Notes
+
+![[IS2206 - 11. L10 Change Management.pdf]]

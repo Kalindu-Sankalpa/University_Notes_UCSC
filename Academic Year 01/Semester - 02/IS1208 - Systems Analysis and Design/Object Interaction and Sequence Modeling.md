@@ -39,3 +39,9 @@ While **not technically part of UML**, UI Flow Diagrams (also called **Storyboar
 - **Interaction Fragments:** Grouping messages for **Reuse** and logic (like If/Else).
 - **UI Flow (Storyboards):** The **"Roadmap"** of the user interface; maps screen navigation.
 - **BEC Reminder:** Sequence diagrams often use **B**oundary (UI), **E**ntity (Data), and **C**ontrol (Logic) classes to show interaction.
+
+---
+
+# Lecture Notes
+
+![[IS1208 - Object Interaction and Sequence Modeling.pdf]]

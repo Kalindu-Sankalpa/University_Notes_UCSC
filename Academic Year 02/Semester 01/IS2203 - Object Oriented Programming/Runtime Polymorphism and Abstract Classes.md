@@ -181,3 +181,9 @@ int main() {
     return 0;
 }
 ```
+
+---
+
+# Lecture Notes
+
+![[IS2203 - 10. Polymorphism.pdf]]

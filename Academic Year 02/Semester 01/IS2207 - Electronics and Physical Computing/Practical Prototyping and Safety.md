@@ -53,3 +53,10 @@ Modern electronics rely on specialized software for design and simulation.
     2. **Transfer:** Use a hot iron to transfer the toner design onto a copper-clad board.
     3. **Etching:** Immerse the board in a solution (like ferric chloride) to dissolve exposed copper, leaving only your designed traces.
     4. **Drilling & Assembly:** Use a Dremel tool to drill holes for through-hole components and then solder them manually.
+
+---
+
+# Lecture Notes
+
+![[IS2207 - 12. Physical Computing & Arduino.pdf]]
+![[IS2207 - 13. Low-Level Assembly Programming (ATmega328P).pdf]]

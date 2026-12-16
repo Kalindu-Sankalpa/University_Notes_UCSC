@@ -100,3 +100,10 @@ If deleting from a leaf causes the node to have fewer than $\lceil m/2 \rceil - 
 - **Relational Databases:** Primary and secondary indexing engines (MySQL InnoDB B+ Trees, PostgreSQL, SQLite, Oracle DB).
 - **File Systems:** Directory and file allocation mapping (NTFS, ext4, Btrfs, HFS+).
 - **Key-Value Stores:** Embedded storage engines (BerkeleyDB, RocksDB).
+
+---
+
+# Lecture Notes
+
+- [[btree_animation.html|Interactive B-Tree Animation]]
+![[IS2202 - 04. B-Trees.pdf]]

@@ -114,3 +114,9 @@ When an element is deleted from an open-addressed table, its slot **cannot simpl
 - **In-Memory Caching:** High-speed key-value caches (Redis, Memcached).
 - **Database Indexing:** Hash-join operators and hash indexes for point queries.
 - **Cryptography & Security:** Password hashing (bcrypt, SHA-256) and data integrity checksums.
+
+---
+
+# Lecture Notes
+
+![[IS2202 - 05. Hashing.pdf]]

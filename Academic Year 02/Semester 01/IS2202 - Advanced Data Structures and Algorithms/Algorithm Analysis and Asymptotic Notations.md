@@ -173,3 +173,9 @@ $$T(n) = \Theta(g(n)) \iff \exists \; c_1 > 0, c_2 > 0, n_0 > 0 \quad \text{such
 | **Factorial Time** | $O(n!)$ | Traveling Salesperson Problem (brute force), Permutations |
 
 $$\text{Growth Order: } O(1) < O(\log n) < O(n) < O(n \log n) < O(n^2) < O(n^3) < O(2^n) < O(n!)$$
+
+---
+
+# Lecture Notes
+
+![[IS2202 - 02. Algorithm Analysis and Big-Oh.pdf]]

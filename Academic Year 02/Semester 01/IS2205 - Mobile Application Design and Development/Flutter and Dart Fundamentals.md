@@ -39,3 +39,9 @@ A key difference between native Android and Flutter is how they handle screen co
 
 - **FlutterActivity****:** Unlike native development where every screen might be a new Activity, a Flutter app typically runs inside a **single native container** called `FlutterActivity`.
 - **Internal Routing:** The Flutter framework manages its own **routing, state, and rendering** entirely within that one native window.
+
+---
+
+# Lecture Notes
+
+![[IS2205 - 11. Week-11-Notes.pdf]]

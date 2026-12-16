@@ -43,3 +43,9 @@ The Android system is organized into a specific hierarchy:
 3. **Android Runtime (ART) & Native Libraries:** ART executes **DEX files** (bytecode) using **Ahead-of-Time (AOT)** and **Just-in-Time (JIT)** compilation. Native C/C++ libraries (like Webkit or OpenGL) support core system functions.
 4. **Java API Framework:** The "bread and butter" for developers, providing the **View System**, **Resource Manager**, and **Activity Manager** needed to build apps.
 5. **System Apps:** Core applications (Dialer, Email, Camera) that sit at the top of the stack and use the same framework APIs available to independent developers.
+
+---
+
+# Lecture Notes
+
+![[IS2205 - 01. Week 1 - Notes.pdf]]

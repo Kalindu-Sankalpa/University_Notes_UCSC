@@ -43,3 +43,9 @@ Android Studio’s emulator allows you to test sensor functionality without a ph
 
 - **Device Pose:** You can click and drag a 3D phone model to simulate rotating, spinning, or tilting the device.
 - **GPS Movement:** The emulator allows you to mark places on an interactive map or import `.gpx` files to simulate moving along a real-world path.
+
+---
+
+# Lecture Notes
+
+![[IS2205 - 08. Week-8-Note.pdf]]

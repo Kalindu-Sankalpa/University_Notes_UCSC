@@ -41,3 +41,10 @@ Gradle handles the heavy lifting of turning your code into a runnable app:
 - **Build Cycle:** It automates compiling sources, running tests, and installing the app on a device.
 - **Dependencies:** It manages third-party libraries and project-specific settings.
 - **Variants:** By default, the IDE configures a **debug** variant for development and a **release** variant for final deployment.
+
+---
+
+# Lecture Notes
+
+![[IS2205 - 03. Week-4 Note.pdf]]
+![[IS2205 - 19. Android Studio Installation.pdf]]

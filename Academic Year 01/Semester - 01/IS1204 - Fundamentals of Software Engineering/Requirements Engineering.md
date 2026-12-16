@@ -43,3 +43,9 @@ The RE process is not a single step but a cycle involving several key activities
 - **Complete:** They cover all needs.
 - **Necessary and Traceable:** Each requirement should have a clear purpose and be trackable throughout the project.
 - **Testable:** It must be possible to verify that the requirement has been met.
+
+---
+
+# Lecture Notes
+
+![[7.Requirement_Engineering_PartI.pdf]]

@@ -47,3 +47,9 @@ To reduce complexity and improve clarity, analysts follow these rules:
 - **G5:** Avoid OR gateways.
 - **G6:** Use verb-noun labels for activities.
 - **G7:** Decompose any model with more than 30 elements.
+
+---
+
+# Lecture Notes
+
+![[IS2206 - 06. L05 Process Discovery.pdf]]
