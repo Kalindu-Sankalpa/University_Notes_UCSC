@@ -68,9 +68,3 @@
 	- **Hosting vs. Cloud-Native (`IDEAL`):** Isolated state, Distribution, Elasticity, Automated management, and Loose coupling across five workload shapes and Cloud Bursting.
 	- **Statelessness, Load Balancing & REST:** Solving the shopping cart bottleneck via external state stores, REST's 6 constraints, Uniform HTTP Contracts, and ACID vs. BASE consistency.
 	- **Multitenancy & Resilience Engineering:** Total Isolation vs. Data Isolation vs. Data Segregation, Multi-Single-Tenancy containers, Robust/Resilient/Antifragile maturity, MTBF vs. MTTR, and Active-Active vs. Active-Passive failover.
-
----
-
-# IS2212 Syllabus
-
-![[IS2212 - Syllabus.pdf]]

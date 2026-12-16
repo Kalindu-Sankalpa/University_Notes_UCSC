@@ -33,9 +33,3 @@
 	- **Strategic Enterprise IoT & Servitization:** 4-tier cyber-physical IoT architecture, edge vs. cloud analytics, and Rolls-Royce "Power by the Hour" business model transformation.
 	- **Organizational Crowdsourcing:** Crowd innovation (Dell IdeaStorm), crowd problem-solving (InnoCentive), crowd intelligence, and crowd labor.
 	- **Emerging Horizons:** 5G-Advanced (Release 20), 6G standardization roadmap (2026–2029), and edge computing fabrics.
-
----
-
-# IS2208 Syllabus
-
-![[IS2208 - Syllabus.pdf]]

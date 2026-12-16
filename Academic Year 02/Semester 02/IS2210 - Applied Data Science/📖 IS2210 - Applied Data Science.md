@@ -51,9 +51,3 @@
 	- **Core Classifiers:** K-Nearest Neighbors (Euclidean, Manhattan, Hamming distances & $K$ selection), Naive Bayes (Bayes' theorem & independence assumption), and Logistic Regression (Sigmoid & 0.5 threshold).
 	- **Regression & Optimization:** Simple/Multiple/Polynomial/Regularized regression, hypothesis space, MSE cost function, and Gradient Descent.
 	- **Evaluation Metrics:** Confusion Matrix (TP/TN/FP/FN), Accuracy, Precision, Recall, $F_1$-Score, ROC-AUC curves, and regression errors (MAE, MSE, RMSE, $R^2$).
-
----
-
-# IS2210 Syllabus
-
-![[IS2210 - Syllabus.pdf]]
