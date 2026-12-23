@@ -68,3 +68,17 @@
 	- **Hosting vs. Cloud-Native (`IDEAL`):** Isolated state, Distribution, Elasticity, Automated management, and Loose coupling across five workload shapes and Cloud Bursting.
 	- **Statelessness, Load Balancing & REST:** Solving the shopping cart bottleneck via external state stores, REST's 6 constraints, Uniform HTTP Contracts, and ACID vs. BASE consistency.
 	- **Multitenancy & Resilience Engineering:** Total Isolation vs. Data Isolation vs. Data Segregation, Multi-Single-Tenancy containers, Robust/Resilient/Antifragile maturity, MTBF vs. MTTR, and Active-Active vs. Active-Passive failover.
+
+### Part 3: Cloud-Native Building Blocks & Cloud Data Architecture
+
+7. [[Cloud-Native Building Blocks]]
+	- **Compute Execution Continuum:** Contrasting Virtual Servers, Containers (lightweight namespace/kernel sharing), and Serverless (FaaS) across isolation, startup latency, and workload fit.
+	- **Immutable Containers & Orchestration:** `Dockerfile` layering, registries, immutability invariant, Kubernetes self-healing/rolling updates, and avoiding resume-driven architecture.
+	- **Serverless & Event-Driven Pipelines:** Stateless FaaS economics, scale-to-zero trade-offs, and retailer workload placement.
+	- **Infrastructure as Code (IaC) & Disposability:** Declarative idempotency, Provisioning (Terraform) vs. Config Management (Ansible), Pets vs. Cattle rebuild culture, SRE error budgets, and the **FROSST** cloud-readiness rubric.
+
+8. [[Data in the Cloud]]
+	- **Seven Data Characteristics:** Physical location, performance, volatility, volume, regulations, transaction boundaries, and retention driving storage & tenancy decisions.
+	- **Storage Levels & Polyglot Persistence:** Block (EBS), File (NFS/SMB), Object (S3), and SQL vs. NoSQL families (Key-Value, Column, Document, Graph) in the "One System, Five Data Stores" case.
+	- **Consistency, Tiering & 3-2-1 Backups:** Strict (ACID) vs. Eventual (BASE) replication, vertical storage tiering, why replication is not backup, and the 3-2-1 rule.
+	- **Disaster Recovery & Data Sovereignty:** Business-defined RPO/RTO across Backup/Restore, Cold, Warm, and Hot topologies, Sri Lanka PDPA/GDPR jurisdictional boundaries, and Data Gravity.

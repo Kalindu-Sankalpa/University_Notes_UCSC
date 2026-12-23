@@ -48,3 +48,9 @@
 	- **Concurrency Control Anomalies:** Diagnosing Lost Updates, Dirty Reads (Temporary Updates), Incorrect Summaries, Unrepeatable Reads, and Phantom Reads.
 	- **Scheduler Serializability, Locking & 2PL:** Conflict serializability (`read`/`write` conflicts), five-tier lock granularity (DB → Field + escalation), Shared (`S`) / Exclusive (`X`) lock compatibility, Two-Phase Locking (`2PL`), and deadlock guards.
 	- **ANSI SQL Isolation Levels:** Trading throughput vs. anomaly prevention across `READ UNCOMMITTED`, `READ COMMITTED`, `REPEATABLE READ`, `SERIALIZABLE`, and `READ ONLY / SNAPSHOT`.
+
+5. [[Fundamentals of Data Governance]]
+	- **Value & Compliance Imperative:** Turning data from a storage cost into a trusted asset while avoiding GDPR/FTC/PDPA enforcement fines.
+	- **Core Components & Levels:** Policies (*WHAT*), Procedures (*HOW* — anonymization), Roles (*WHO*), Strategic/Tactical/Operational levels, 5-step scalable framework, and continuous improvement.
+	- **Operating Models & Accountability:** Centralized, Federated, and Replicated topologies alongside CDO, DPO, Data Owners, Data Stewards, Data Custodians, and Data Users (ABC Hospital case study).
+	- **Implementation, Tooling & SL PDPA:** BARC $\le 3$-month iterative pilots, Open-Source Governance Stack (Apache Atlas/OpenMetadata, Ranger, Great Expectations, Airflow/dbt), and Sri Lanka PDPA No. 9 of 2022 Bank Case Study.
