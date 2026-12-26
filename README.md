@@ -3,8 +3,8 @@
   <p><strong>University of Colombo School of Computing (UCSC)</strong><br />An open, structured Obsidian knowledge base for IS undergraduates</p>
   <p>
     <img src="https://img.shields.io/badge/Made%20with-Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white" alt="Obsidian" />
-    <img src="https://img.shields.io/badge/Markdown%20Notes-204-0EA5E9?style=flat-square" alt="204 Notes" />
-    <img src="https://img.shields.io/badge/Lecture%20%26%20Past%20Paper%20PDFs-251-10B981?style=flat-square" alt="251 PDFs" />
+    <img src="https://img.shields.io/badge/Markdown%20Notes-211-0EA5E9?style=flat-square" alt="211 Notes" />
+    <img src="https://img.shields.io/badge/Lecture%20%26%20Past%20Paper%20PDFs-258-10B981?style=flat-square" alt="258 PDFs" />
     <img src="https://img.shields.io/badge/Current%20Coverage-Year%2001%20%26%20Year%2002-F59E0B?style=flat-square" alt="Year 01 & Year 02" />
   </p>
 </div>
@@ -28,7 +28,7 @@ In addition to Markdown notes and lecture slides, the vault includes standalone 
 | Academic Year | Semester | Markdown Notes | PDFs | Status |
 | :--- | :--- | :---: | :---: | :--- |
 | **Year 01** | Semester 01 & 02 | 112 | 117 | Complete |
-| **Year 02** | Semester 01 & 02 | 91 | 113 | In progress (Sem 02 active) |
+| **Year 02** | Semester 01 & 02 | 98 | 120 | In progress (Sem 02 active) |
 | **Past Papers** | Year 01 & Year 02 | 1 | 21 | Growing archive |
 | **Years 03 & 04** | — | — | — | Planned |
 
